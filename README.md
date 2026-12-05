@@ -705,3 +705,7 @@ The cost savings across each individual failure-cost component (C<sub>trans</sub
 </table>
 
 ---
+
+## References
+
+The complete bibliography, related works, and dataset sources cited in this paper are listed in [references.md](references.md).
